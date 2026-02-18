@@ -63,8 +63,3 @@ Interactive JavaScript-based slicing game with score tracking.
 - Secure a Software Developer Internship
 
 ---
-
-📫 Connect with me:  
-https://www.linkedin.com/in/prasana-shangloo/
-LinkedIn: [Add your LinkedIn]  
-Email: [Add your Email]
